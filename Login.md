@@ -1,5 +1,3 @@
-# Login Page
-
 The login page currently includes options to log in with an email/password combination or through Google OAuth 2.0. As of now, signing in with the same email with both options will create two separate accounts.
 
 ## Email/Password
