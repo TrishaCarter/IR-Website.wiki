@@ -1,4 +1,5 @@
-# Integrating Cloud Computing
+For this project, we wanted to integrate our knowledge of Cloud Computing by using it as the backend of our project, focusing on Google Cloud services.
+
 ## Google Cloud
 The Internal Representation Website is to be hosted using Google Cloud by using Cloud Build trigger to build a branch (main) of this GitHub and then use Google App Engine to deploy the app correctly.
 
