@@ -1,5 +1,36 @@
 # Integrating Cloud Computing
-## Google Firebase
-The Internal Representation Website is hosted by Google Firebase and can be accessed at irwebsite.com whenever the index.html is completed. 
+## Google Cloud
+The Internal Representation Website is to be hosted using Google Cloud by using Cloud Build trigger to build a branch (main) of this GitHub and then use Google App Engine to deploy the app correctly.
 
-This Google Firebase project includes a Firestore Database with a structure for holding user data that will be described in further detail in the future.
+## Firestore Database
+This Google Firebase project includes a Firestore Database which is integrated using an event listener. The database currently stores data for users, user settings, problems, and problem solutions. The structure is as follows:
+
+users (collection)
+  - username (string): The unique identifier for the user.
+  - email (string): The user's email address.
+  - hashed_password (string): Password hash.
+  - salt (string): Salt used for password hashing.
+  - session_id (string): Active session identifier.
+  - currency_tracking (number initialized as 0): tracking of points, or the "fake currency" used for solution rewards.
+
+settings (collection)
+  - uid (string): The user ID this setting belongs to.
+  - setting1, ..., settingN (string(s)): Custom settings.
+      - ex. contrast, mode, theme
+
+problems (collection)
+  - problem_id (string): Unique problem identifier.
+  - name (string): Problem title.
+  - description (string): Detailed description of the problem.
+  - submitter_sol (string): Submitter's proposed solution.
+
+solutions (collection)
+  - uid (string): Unique identifier for solution owner
+  - sol_id (string): Unique identifier for the solution.
+  - prob_id (string): Associated problem's ID.
+  - solution (string): The proposed solution content.
+  - cpu_metric (string): Statistics for returned metrics targeting the CPU.
+  - gpu_metric (string): Statistics for returned metrics targeting the GPU.
+  - rank (string): Measurement compared to other solutions.
+
+The database also has some basic security rules to check for null values in primary keys before writing.
