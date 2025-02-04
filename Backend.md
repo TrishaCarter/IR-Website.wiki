@@ -3,6 +3,12 @@ For this project, we wanted to integrate our knowledge of Cloud Computing by usi
 ## Google Cloud
 The Internal Representation Website  hosted using Google Cloud'sApp Engine to deploy the app. It can be accessed at https://irwebsite-444921.uc.r.appspot.com/login.
 
+When pulled from GitHub:
+
+npm run build
+gcloud app deploy
+gcloud app browse or go to website directly
+
 ## Firestore Database
 This Google Firebase project includes a Firestore Database which is integrated using an event listener. The database currently stores data for users, user settings, problems, and problem solutions. The structure is as follows:
 
