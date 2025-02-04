@@ -1,1 +1,3 @@
-# Bruh settings
+# Account Page
+
+# Account Settings
