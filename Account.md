@@ -1,4 +1,4 @@
-# Account Page
+# Profile Page
 The /account page is a hub for users to look at information relevant to their Refactr account. It consists of two separate information boxes.
 
 ## Left Information Panel
