@@ -1,7 +1,7 @@
 For this project, we wanted to integrate our knowledge of Cloud Computing by using it as the backend of our project, focusing on Google Cloud services.
 
 ## Google Cloud
-The Internal Representation Website is to be hosted using Google Cloud by using Cloud Build trigger to build a branch (main) of this GitHub and then use Google App Engine to deploy the app correctly.
+The Internal Representation Website  hosted using Google Cloud'sApp Engine to deploy the app. It can be accessed at https://irwebsite-444921.uc.r.appspot.com/login.
 
 ## Firestore Database
 This Google Firebase project includes a Firestore Database which is integrated using an event listener. The database currently stores data for users, user settings, problems, and problem solutions. The structure is as follows:
@@ -9,9 +9,7 @@ This Google Firebase project includes a Firestore Database which is integrated u
 users (collection)
   - username (string): The unique identifier for the user.
   - email (string): The user's email address.
-  - hashed_password (string): Password hash.
-  - salt (string): Salt used for password hashing.
-  - session_id (string): Active session identifier.
+  - uid (string): Unique identifier for the user
   - currency_tracking (number initialized as 0): tracking of points, or the "fake currency" used for solution rewards.
 
 settings (collection)
