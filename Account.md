@@ -26,7 +26,7 @@ User has the ability to change/update their profile picture on the account setti
 Display the current email that they used to log in or sign up for their account. This field is currently static and can't be changed. 
 
 ## Change Password 
-This field allows the user to change their current password. Later versions possibly have some sort of authentication method or another field to enter their current password before they can change their current password. 
+This field allows the user to change their current password. Later versions possibly have some sort of authentication method or another field to enter their current password before they are allowed to change their current password. 
 
 ## Light/Dark Mode 
 Allows the user toggle between light and dark mode for the website. 
