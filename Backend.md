@@ -5,9 +5,10 @@ The Internal Representation Website  hosted using Google Cloud'sApp Engine to de
 
 When pulled from GitHub:
 
-npm run build
-gcloud app deploy
-gcloud app browse or go to website directly
+### npm run build
+### gcloud app deploy
+### gcloud app browse or go to website directly
+(Must have Google Cloud project permission)
 
 ## Firestore Database
 This Google Firebase project includes a Firestore Database which is integrated using an event listener. The database currently stores data for users, user settings, problems, and problem solutions. The structure is as follows:
