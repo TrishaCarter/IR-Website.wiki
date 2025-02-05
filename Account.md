@@ -14,3 +14,4 @@ In later versions of the website, this panel is also to include statistics about
 The right panel in the /account page will provide the user with information about themselves and how other users can view them. It will include an up-to-date representation of their profile picture and username, along with a spot to change their account settings. Below the profile view, there is information that the user has entered that relate to their coding experience. As of now, the two sections that this includes are proficient programming languages and specific coding skills.
 
 # Account Settings
+The /account-setting page is for the user to be able to personalize the website to their liking, but most importantly be able to change/update their username, password, and email address. In the future, more setting/features will included on the /account-setting page such 
