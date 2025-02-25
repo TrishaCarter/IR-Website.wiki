@@ -30,3 +30,29 @@ This field allows the user to change their current password. Later versions poss
 
 ## Light/Dark Mode 
 Allows the user to toggle between light and dark mode for the website. 
+
+# Onboarding Process
+Upon first full login and redirect to the user dashboard, an onboarding process exists to finish setting up the user's account. This onboarding process involves the 3 following steps.
+
+## Username Modal
+The first popup in the onboarding process asks the user to enter their username. As of now there is no username validation, but this will be addressed in a future sprint.
+
+## Coding Skills Modal
+The second popup in the onboarding process asks the user for the coding skills they think are their strongest. This is purely cosmetic, and will only be shown on their account page as a sort-of description.
+The currently available options for selection are:
+* Algorithms
+* Data Structures
+* Web Development
+* Machine Learning
+* Cybersecurity
+
+## Programming Languages Modal
+The third and final popup in the onboarding process asks the user for their favorite programming languages. This is also purely cosmetic, and will only be shown on their account page as a sort-of description.
+The currently available options for selection are:
+* Python
+* Javascript
+* C++
+* Java
+* Rust
+* Go
+* Typescript
