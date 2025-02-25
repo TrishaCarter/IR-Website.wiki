@@ -40,3 +40,18 @@ solutions (collection)
   - rank (string): Measurement compared to other solutions.
 
 The database also has some basic security rules to check for null values in primary keys before writing.
+
+## Compiler Docker Instance
+The backend includes a Docker instance hosting a Flask server. This flask server is to serve as an API endpoint for the frontend to connect to the compiler in the cloud.
+
+The Docker instance runs the python script app.py, which opens a flask server running the following POST request opening:
+
+`@app.route('/run', methods=['POST'])
+def run_script():
+    try:
+        output = subprocess.check_output(["python", "script.py"], universal_newlines=True)
+        return jsonify({"output": output})
+    except subprocess.CalledProcessError as e:
+        return jsonify({"error": str(e)}), 500`
+
+This runs on port 1738 for the frontend to send requests to the compiler. As of now, the "script.py" file that is running simply involves a console log; however, this will soon be replaced with compiler code to begin the full process from the frontend to the optimizer.
