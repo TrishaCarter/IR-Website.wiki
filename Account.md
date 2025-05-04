@@ -2,13 +2,10 @@
 The /account page is a hub for users to look at information relevant to their Refactr account. It consists of two separate information boxes.
 
 ## Left Information Panel
-The left panel in the /account page is a feed for the user's progress concerning activities with problems and solutions. As of now, it is designed to pull the specific code problems that a user is current working on and/or left unsolved. It will pull problem information such as:
+The left panel in the /account page is a feed for the user's progress concerning activities with problems and solutions. It is designed to pull the specific code problems that a user is current working on or hasn't yet solved. It will pull problem information such as:
 - Problem name
-- Problem difficulty
-- Problem tags
+- Problem description
 - Button to view specific problem
-
-In later versions of the website, this panel is also to include statistics about the user's success with problems. Statistics about the user's overall rankings in the system, amount of solved-to-unsolved, etc. It is also most likely going to hold a place for the user to see the recent solutions that have been submitted.
 
 ## Right Information Panel
 The right panel in the /account page will provide the user with information about themselves and how other users can view them. It will include an up-to-date representation of their profile picture and username, along with a spot to change their account settings. Below the profile view, there is information that the user has entered that relate to their coding experience. As of now, the two sections that this includes are proficient programming languages and specific coding skills.
