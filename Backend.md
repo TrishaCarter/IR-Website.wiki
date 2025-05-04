@@ -49,5 +49,5 @@ This Google Firebase project includes a Firestore Database which is integrated u
 
 The database has added security measures included restrictions of read/write access, authentication, and role-based access.
 
-## Compiler Docker Instance
+## Reverse Proxy Server
 The backend includes a Cloud Run instance hosting a Flask reverse proxy server to connect with our physical backend that runs our `perf stat` commands and optimizer that need a physical CPU to get proper metrics.
