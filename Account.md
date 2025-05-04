@@ -20,7 +20,7 @@ This field allows the user to change their username to what they desire and to b
 User has the ability to change/update their profile picture on the account setting and be updated on the navigation bar. 
 
 ## Email 
-Display the current email that they used to log in or sign up for their account. This field is currently static and can't be changed. 
+User has the ability to change the current email that they used to log in or sign up for their account. 
 
 ## Change Password 
 This field allows the user to change their current password. Later versions possibly have some sort of authentication method or another field to enter their current password before they are allowed to change their current password. 
@@ -32,7 +32,7 @@ Allows the user to toggle between light and dark mode for the website.
 Upon first full login and redirect to the user dashboard, an onboarding process exists to finish setting up the user's account. This onboarding process involves the 3 following steps.
 
 ## Username Modal
-The first popup in the onboarding process asks the user to enter their username. As of now there is no username validation, but this will be addressed in a future sprint.
+The first popup in the onboarding process asks the user to enter their username. As of now there is no username validation.
 
 ## Coding Skills Modal
 The second popup in the onboarding process asks the user for the coding skills they think are their strongest. This is purely cosmetic, and will only be shown on their account page as a sort-of description.
