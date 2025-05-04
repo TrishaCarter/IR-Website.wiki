@@ -45,9 +45,8 @@ This Google Firebase project includes a Firestore Database which is integrated u
 | `uid`        | `string`  | Foreign key to a user           |
 | `probid`     | `string`  | Foreign key to a problem        |
 
-```
-![database_scheme](https://github.com/user-attachments/assets/8e45779b-511b-422d-999f-7ade1a4fb360)
-```
+### ![database_scheme](https://github.com/user-attachments/assets/8e45779b-511b-422d-999f-7ade1a4fb360)
+
 The database has added security measures included restrictions of read/write access, authentication, and role-based access.
 
 ## Compiler Docker Instance
